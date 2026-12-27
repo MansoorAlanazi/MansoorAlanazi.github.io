@@ -480,6 +480,7 @@
       <a href="#" class="brand">Mansour<span>.</span></a>
       <nav class="nav-links">
         <a href="#kacst-project">KACST Project</a>
+        <a href="#redeyes">RedEyes</a>
         <a href="#mirsad-ai">Mirsad AI</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
@@ -505,6 +506,7 @@
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#kacst-project">Explore KACST Project</a>
+            <a class="btn btn-secondary" href="#redeyes">Watch RedEyes</a>
             <a class="btn btn-secondary" href="#mirsad-ai">View Mirsad AI</a>
             <a class="btn btn-secondary" href="assets/Mansour_Alanazi_Resume.pdf" download>Download Resume (PDF)</a>
             <a class="btn btn-secondary" href="https://github.com/MansoorAlanazi" target="_blank" rel="noopener">GitHub</a>
@@ -633,6 +635,62 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured CV Project: RedEyes -->
+    <section id="redeyes">
+      <div class="section-head">
+        <div class="section-kicker">Personal Project · Computer Vision &amp; Storytelling</div>
+        <h2 class="section-title">RedEyes — Your Data Gives You Away</h2>
+        <p class="section-subtitle">
+          I have a real passion for video games, especially Resident Evil and its iconic characters, so I asked
+          myself: why not bring that passion into my studies and projects? RedEyes turns ready-made computer vision
+          tools into a short cinematic story: one target hidden in an army of identical clones, exposed by a single
+          detail, his red eyes.
+        </p>
+      </div>
+
+      <div class="case-study">
+        <div class="case-header">
+          <div>
+            <h3>From a Gaming Idea to a Cinematic CV Demo</h3>
+            <div class="case-meta">Python · YOLO26n · ByteTrack · OSNet · OpenCV · Kokoro · DaVinci Resolve</div>
+          </div>
+          <span class="pill">Awareness Project · GitHub</span>
+        </div>
+
+        <video controls preload="metadata" playsinline
+               style="width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; background: #000; display: block;">
+          <source src="assets/RedEyes-demo.mp4" type="video/mp4" />
+        </video>
+        <div class="visual-caption">AI-generated scenes and music. Sound effects are AI-generated, with some from the free Mixkit library.</div>
+
+        <div class="grid-2" style="margin-top: 18px;">
+          <div class="card" style="background: var(--surface-2); padding: 20px;">
+            <h3 style="font-size: 1rem; margin-bottom: 8px;">How It Came Together</h3>
+            <ul>
+              <li><strong>Test first:</strong> person detection (<code>YOLO26n</code>), tracking (<code>ByteTrack</code>) and appearance-based re-identification (<code>OSNet</code>), checked successfully on real photos and faces.</li>
+              <li><strong>The challenge in the story:</strong> when everyone looks the same, appearance is not enough, so a simple <code>OpenCV</code> (HSV) check looks for the red eyes.</li>
+              <li><strong>The film:</strong> synthetic scenes, a custom scanning HUD, locally generated radio voices and final editing in DaVinci Resolve.</li>
+            </ul>
+          </div>
+          <div class="card" style="background: var(--surface-2); padding: 20px;">
+            <h3 style="font-size: 1rem; margin-bottom: 8px;">The Message</h3>
+            <p>
+              It is easy to assume you can disappear into a crowd. One small piece of data can be enough to single
+              you out. The goal was not to build a new model, but to use existing ones to tell that idea visually.
+            </p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">
+              Unofficial, non-commercial fan project. Resident Evil and its characters belong to Capcom.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-actions">
+          <a class="btn btn-primary" href="https://github.com/MansoorAlanazi/RedEyes-Ai" target="_blank" rel="noopener">View Source on GitHub</a>
+          <a class="btn btn-secondary" href="https://github.com/MansoorAlanazi/RedEyes-Ai/blob/main/README.ar.md" target="_blank" rel="noopener">Arabic README</a>
         </div>
       </div>
     </section>
