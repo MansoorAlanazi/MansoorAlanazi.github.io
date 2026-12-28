@@ -218,10 +218,10 @@
       justify-self: end;
       width: 100%;
       max-width: 248px;
-      background: var(--surface);
-      padding: 6px;
-      border: 1px solid var(--rule);
-      border-radius: 6px;
+      background: transparent;
+      padding: 0;
+      border: none;
+      border-radius: 0;
     }
 
     .portrait-frame img {
@@ -229,8 +229,10 @@
       aspect-ratio: 1 / 1;
       object-fit: cover;
       object-position: top center;
-      border-radius: 3px;
-      background: #e6eaee;
+      border-radius: 8px;
+      background: transparent;
+      mix-blend-mode: multiply;
+      filter: contrast(1.03) saturate(0.95);
     }
 
     /* Key figures strip */
@@ -367,11 +369,26 @@
       border-radius: 3px;
     }
 
+    figure.media-frame--dark {
+      background: #10161c;
+      border-color: #222c36;
+      padding: 12px;
+    }
+
+    figure.media-frame--dark img {
+      background: #0b1015;
+      filter: contrast(1.05) brightness(1.03);
+    }
+
     figcaption {
       font-size: 0.82rem;
       color: var(--ink-3);
       margin-top: 8px;
       line-height: 1.45;
+    }
+
+    figure.media-frame--dark figcaption {
+      color: #c2ccd4;
     }
 
     .video-frame {
@@ -717,11 +734,11 @@
               <li><strong>Clean output:</strong> <strong>211,885 restaurants</strong> and <strong>510,169 food items</strong> ready for classification and spatial analysis.</li>
             </ul>
             <div class="media-grid">
-              <figure class="media-frame">
+              <figure class="media-frame media-frame--dark">
                 <img src="assets/preprocessing.png" alt="Preprocessing pipeline from 841,008 raw items to 510,169 clean items" onerror="this.parentElement.style.display='none'" />
                 <figcaption>Preprocessing flow reducing 841,008 raw items to 510,169 clean items.</figcaption>
               </figure>
-              <figure class="media-frame">
+              <figure class="media-frame media-frame--dark">
                 <img src="assets/sfda-compliance.png" alt="SFDA calorie display compliance chart" onerror="this.parentElement.style.display='none'" />
                 <figcaption>SFDA compliance: 66.51% with calories versus 33.49% without.</figcaption>
               </figure>
@@ -752,11 +769,11 @@
               <li>Healthy items tended to cost less than unhealthy alternatives across categories, while healthy pricing correlated positively with neighborhood socioeconomic status (<strong>r = 0.558, p = 1.224e-12</strong>).</li>
             </ul>
             <div class="media-grid">
-              <figure class="media-frame">
+              <figure class="media-frame media-frame--dark">
                 <img src="assets/riyadh-map.png" alt="Healthy food availability map across Riyadh neighborhoods" onerror="this.parentElement.style.display='none'" />
                 <figcaption>Healthy food availability by Riyadh neighborhood.</figcaption>
               </figure>
-              <figure class="media-frame">
+              <figure class="media-frame media-frame--dark">
                 <img src="assets/price-calories-heatmap.png" alt="Price versus calories density heatmap" onerror="this.parentElement.style.display='none'" />
                 <figcaption>Price vs. calories density heatmap across food items.</figcaption>
               </figure>
